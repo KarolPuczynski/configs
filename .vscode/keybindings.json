@@ -1,0 +1,8 @@
+[
+    {
+        "key": "ctrl+shift+g",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": { "text": " | grep -i "},
+        "when": "terminalFocus"
+    }
+]
