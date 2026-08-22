@@ -1,0 +1,40 @@
+{
+    "files.autoSave": "afterDelay",
+    "editor.defaultFormatter": "GitHub.copilot-chat",
+    "editor.mouseWheelZoom": true,
+    "editor.fontFamily": "monospace",
+    "editor.fontLigatures": false,
+    "terminal.integrated.fontFamily": "monospace",
+    "workbench.settings.applyToAllProfiles": [
+                
+        "editor.fontFamily"
+    ],
+    "workbench.colorTheme": "GitHub Dark Dimmed",
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.minimap.enabled": false,
+    "python.terminal.useEnvFile": true,
+    "git.confirmSync": false,
+    "chat.tools.terminal.enableAutoApprove": true,
+    "chat.tools.terminal.autoApprove": {
+        "/^git diff\\b/": true,
+        "/^git log\\b/": true,
+        "/^git status\\b/": true,
+        "/^git branch\\b/": true,
+        "/^git show\\b/": true,
+        "/^git fetch\\b/": true,
+        "/^cat\\b/": true,
+        "/^tail\\b/": true,
+        "/^head\\b/": true,
+        "/^pwd\\b/": true,
+        "/^which\\b/": true,
+        "/^docker compose ps\\b/": true,
+        "/^docker compose logs\\b/": true,
+        "/^ls\\b/": true,
+        "/^grep\\b/": true,
+        "/^find\\b/": true,
+        "/^docker ps\\b/": true,
+        "/^docker inspect\\b/": true,
+        "/^docker logs\\b/": true,
+        "/^docker volume\\b/": true
+    }
+}
